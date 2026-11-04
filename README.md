@@ -36,4 +36,4 @@ streamlit run src/app.py
 CV text is processed in memory only and is not stored.
 
 ## Next steps
-Collect full job descriptions, add LLM explanations, Docker + CI.git init
+Collect full job descriptions, add LLM explanations, Docker + CI
